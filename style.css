@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+    background-image:linear-gradient(to bottom, lightblue, white);
+}
+
+h1:hover {
+    background-image:linear-gradient(to bottom, orange, yellow );
+    color: azure;
+    padding: 7px;
+}
+
+header {
+    background-image:linear-gradient(to bottom, yellow, orange);
+    color: azure;
+}
+
+footer {
+    display: flex;
+    background-color: white;
+    border-top: 10px solid lightblue;
+    border-bottom: 10px solid lightblue;
+}
+
+h4 {
+    background-image:linear-gradient(to bottom, lightblue, white);
+}
+
+h5 {
+    background-image:linear-gradient(to bottom, lightblue, white);
+    right: 100%;
+}
